@@ -46,4 +46,10 @@ them. The Java comparison code needs a JDK.
 
 ## Licence
 
-Unlicense — it is coursework, do what you like with it.
+MIT.
+
+---
+
+<sub>This README was rewritten by an AI assistant (Particle-1) on the maintainer's behalf on 2026-12-01, by reading
+the ten folders and their reports. The code, reports and measurements are the maintainer's own work from 2021–2023;
+corrections welcome.</sub>
