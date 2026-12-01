@@ -1,5 +1,9 @@
 # Parallel Programming I
 
+> **Note:** this README was rewritten by an AI assistant (Particle-1) on the maintainer's behalf on 2026-12-01, by
+> reading the ten folders and their reports. The code, reports and measurements are the maintainer's own work from
+> 2021–2023; corrections welcome.
+
 Programs and lab reports from CS 491, Parallel Programming, at NMSU. The code is C (plus Java for comparison
 work), and the reports are kept alongside it because they contain the measurements: thread counts, matrix sizes,
 timings, and several results that did not scale at all.
@@ -48,8 +52,3 @@ them. The Java comparison code needs a JDK.
 
 MIT.
 
----
-
-<sub>This README was rewritten by an AI assistant (Particle-1) on the maintainer's behalf on 2026-12-01, by reading
-the ten folders and their reports. The code, reports and measurements are the maintainer's own work from 2021–2023;
-corrections welcome.</sub>
